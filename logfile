@@ -1,0 +1,8 @@
+2025-10-13 09:30:38.265 CAT [12877] LOG:  starting PostgreSQL 14.19 (Homebrew) on x86_64-apple-darwin23.6.0, compiled by Apple clang version 16.0.0 (clang-1600.0.26.6), 64-bit
+2025-10-13 09:30:38.268 CAT [12877] LOG:  listening on IPv6 address "::1", port 5432
+2025-10-13 09:30:38.268 CAT [12877] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-10-13 09:30:38.269 CAT [12877] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-10-13 09:30:38.280 CAT [12878] LOG:  database system was shut down at 2025-10-13 09:15:28 CAT
+2025-10-13 09:30:38.289 CAT [12877] LOG:  database system is ready to accept connections
+2025-10-13 10:06:18.920 CAT [15036] ERROR:  relation "students" does not exist at character 13
+2025-10-13 10:06:18.920 CAT [15036] STATEMENT:  INSERT INTO "students" ("name", "classroom") VALUES ('salim', 'y3b') RETURNING "students"."id"
